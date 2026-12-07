@@ -30,3 +30,6 @@ yarn-error.*
 
 # 法務ページの公開サイト（独立したリポジトリ: kimishidai-diary-legal）
 legal-site/
+
+# セキュリティ監査レポート（直す前の弱点を含むため公開しない）
+docs/review/
